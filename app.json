@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Map",
-    "slug": "Map",
+    "name": "AZKAR_SABAH_APP",
+    "slug": "AZKAR_SABAH_APP",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,9 +24,6 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    },
-    "plugins": [
-      "expo-font"
-    ]
+    }
   }
 }
